@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170425-niedomysl.png
+image: /images/teasers/170425-niedomysl.png
 description: Niedomysl, T., Ernstson, U., & Fransson, U. (2017). The Accuracy of Migration Distance Measures. Population, Space and Place, 23(1), n/a-n/a. https://doi.org...
 aliases:
 - /archive/2017/04/25/niedomysl/

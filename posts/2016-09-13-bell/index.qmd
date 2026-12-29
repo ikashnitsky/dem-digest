@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160913-bell.png
+image: /images/teasers/160913-bell.png
 description: 'Bell, M., Charles-Edwards, E., Ueffing, P., Stillwell, J., Kupiszewski, M., & Kupiszewska, D. (2015). Internal Migration and Development: Comparing Migration...'
 aliases:
 - /archive/2016/09/13/bell/

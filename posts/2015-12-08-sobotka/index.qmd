@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/151208-sobotka.png
+image: /images/teasers/151208-sobotka.png
 description: Sobotka, T., & Beaujouan, É. (2014). Two Is Best? The Persistence of a Two-Child Family Ideal in Europe. Population and Development Review, 40(3), 391–419. h...
 aliases:
 - /archive/2015/12/08/sobotka/

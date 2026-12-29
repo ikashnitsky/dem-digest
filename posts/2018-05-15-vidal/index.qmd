@@ -5,7 +5,7 @@ author: Анна Бурмистрова
 author-id: anna-burmistrova
 categories:
 - archive
-image: /images/180515-vidal.jpg
+image: /images/teasers/180515-vidal.jpg
 description: Vidal, S., Huinink, J., & Feldhaus, M. (2017). Fertility Intentions and Residential Relocations. Demography, 54(4), 1305-1330. https://doi.org/10.1007/s13524...
 aliases:
 - /archive/2018/05/15/vidal/

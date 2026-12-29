@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170214-hayford.png
+image: /images/teasers/170214-hayford.png
 description: 'Hayford, S. R., & Guzzo, K. B. (2016). Fifty Years of Unintended Births: Education Gradients in Unintended Fertility in the US, 1960-2013. Population and Dev...'
 aliases:
 - /archive/2017/02/14/hayford/

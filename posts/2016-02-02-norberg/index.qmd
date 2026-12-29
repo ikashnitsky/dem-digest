@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160202-norberg.png
+image: /images/teasers/160202-norberg.png
 description: Norberg, K., & Pantano, J. (2016). Cesarean sections and subsequent fertility. Journal of Population Economics, 29(1), 5-37. http://doi.org/10.1007/s00148-01...
 aliases:
 - /archive/2016/02/02/norberg/

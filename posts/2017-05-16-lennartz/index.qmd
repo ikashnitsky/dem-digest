@@ -5,7 +5,7 @@ author: Юлия Лонщикова
 author-id: julia-lonshchikova
 categories:
 - archive
-image: /images/170516-lennartz.jpg
+image: /images/teasers/170516-lennartz.jpg
 description: Lennartz, C., Arundel, R., & Ronald, R. (2016). Younger Adults and Homeownership in Europe Through the Global Financial Crisis. Population, Space and Place,...
 aliases:
 - /archive/2017/05/16/lennartz/

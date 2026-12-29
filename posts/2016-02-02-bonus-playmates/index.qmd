@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160202-bonus.png
+image: /images/teasers/160202-bonus.png
 description: Журналистка Кэтрин Гаммон опубликовала в 2009 году любопытную заметку в журнале WIRED. Использовав открытые данные о параметрах моделей, снимавшихся для обло...
 aliases:
 - /bonus/2016/02/02/bonus-playmates/

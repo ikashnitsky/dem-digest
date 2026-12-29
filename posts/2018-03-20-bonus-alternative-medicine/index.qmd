@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/180320-bonus.jpg
+image: /images/teasers/180320-bonus.jpg
 description: 'Johnson, S. B., Park, H. S., Gross, C. P., & Yu, J. B. (2018). Use of Alternative Medicine for Cancer and Its Impact on Survival. JNCI: Journal of the Nation...'
 aliases:
 - /bonus/2018/03/20/bonus-alternative-medicine/

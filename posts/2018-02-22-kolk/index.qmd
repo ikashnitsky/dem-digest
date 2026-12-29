@@ -5,7 +5,7 @@ author: Никита Ганджа
 author-id: nikita-gandzha
 categories:
 - archive
-image: /images/180222-kolk.jpg
+image: /images/teasers/180222-kolk.jpg
 description: Kolk, M., & Hallsten, M. (2017). Demographic and Educational Success of Lineages in Northern Sweden. Population and Development Review, 43(3), 491-512. https...
 aliases:
 - /archive/2018/02/22/kolk/

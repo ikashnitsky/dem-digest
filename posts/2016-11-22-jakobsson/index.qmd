@@ -5,7 +5,7 @@ author: Светлана Бирюкова
 author-id: sveta-biryukova
 categories:
 - archive
-image: /images/161122-jakobsson.png
+image: /images/teasers/161122-jakobsson.png
 description: Jakobsson, N., & Kotsadam, A. (2016). Does marriage affect men's labor market outcomes? A European perspective. Review of Economics of the Household, 14(2),...
 aliases:
 - /archive/2016/11/22/jakobsson/

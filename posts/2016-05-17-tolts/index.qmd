@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160517-tolts.png
+image: /images/teasers/160517-tolts.png
 description: Tolts, M. S. (2015). Demographic Transformations among Ex-Soviet Migrants in Israel. In Research in Jewish Demography and Identity (pp. 146-168). Boston, MA:...
 aliases:
 - /archive/2016/05/17/tolts/

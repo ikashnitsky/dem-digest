@@ -5,7 +5,7 @@ author: Вадим Хрюков
 author-id: vadim-khryukov
 categories:
 - archive
-image: /images/171226-zhang.jpg
+image: /images/teasers/171226-zhang.jpg
 description: Zhang, J. (2017). The Evolution of China's One-Child Policy and Its Effects on Family Outcomes. Journal of Economic Perspectives, 31(1), 141-160. https://doi...
 aliases:
 - /archive/2017/12/26/zhang/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170214-bonus.png
+image: /images/teasers/170214-bonus.png
 description: Несмотря на постоянную справедливую критику, круговые диаграммы пользуются мало объяснимой популярностью при визуализации результатов. Полюбуйтесь, например,...
 aliases:
 - /bonus/2017/02/14/bonus-pie-charts/

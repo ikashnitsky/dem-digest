@@ -5,7 +5,7 @@ author: Анна Левина
 author-id: anna-levina
 categories:
 - archive
-image: /images/170314-guetto.jpg
+image: /images/teasers/170314-guetto.jpg
 description: 'Guetto, R., Mancosu, M., Scherer, S., & Torricelli, G. (2016). The Spreading of Cohabitation as a Diffusion Process: Evidence from Italy. European Journal of...'
 aliases:
 - /archive/2017/03/14/guetto/

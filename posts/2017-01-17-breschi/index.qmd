@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170117-breschi.png
+image: /images/teasers/170117-breschi.png
 description: 'Breschi, M., & Ruiu, G. (2016). Superstitions, religiosity and secularization: an analysis of the periodic oscillations of weddings in Italy. Genus, 72(1), 7...'
 aliases:
 - /archive/2017/01/17/breschi/

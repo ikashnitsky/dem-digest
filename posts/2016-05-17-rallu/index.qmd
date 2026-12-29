@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160517-rallu.png
+image: /images/teasers/160517-rallu.png
 description: Rallu, J.-L. (2016). Projections of Older Immigrants in France, 2008-2028. Population, Space and Place, n/a-n/a. http://doi.org/10.1002/psp.2012
 aliases:
 - /archive/2016/05/17/rallu/

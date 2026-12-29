@@ -1,0 +1,14 @@
+---
+title: "Article Title"
+date: "2026-01-01"
+author: "Илья Кашницкий"
+author-id: ik0x
+categories:
+  - archive
+image: /images/teasers/260101-author.png
+description: "Short plain-text excerpt shown on the homepage card (~160 characters)."
+---
+
+> Author, A. (2026). Article Title. *Journal Name*, 1(1), 1–10. https://doi.org/10.xxxx/xxxxx
+
+Текст обзора...

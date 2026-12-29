@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160412-marshall.png
+image: /images/teasers/160412-marshall.png
 description: Marshall, E. A. (2015). Population Projections and Demographic Knowledge in France and Great Britain in the Postwar Period. Population and Development Review...
 aliases:
 - /archive/2016/04/12/marshall/

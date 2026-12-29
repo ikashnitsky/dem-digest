@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160315-liefbroer.png
+image: /images/teasers/160315-liefbroer.png
 description: Liefbroer, A. C., Poortman, A.-R., & Seltzer, J. A. (2015). Why do intimate partners live apart? Evidence on LAT relationships across Europe. Demographic Res...
 aliases:
 - /archive/2016/03/15/liefbroer/

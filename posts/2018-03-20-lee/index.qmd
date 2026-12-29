@@ -5,7 +5,7 @@ author: Вадим Хрюков
 author-id: vadim-khryukov
 categories:
 - archive
-image: /images/180320-lee.jpg
+image: /images/teasers/180320-lee.jpg
 description: Lee, R., & Zhou, Y. (2017). Does Fertility or Mortality Drive Contemporary Population Aging? The Revisionist View Revisited. Population and Development Revie...
 aliases:
 - /archive/2018/03/20/lee/

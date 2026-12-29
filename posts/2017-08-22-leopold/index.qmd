@@ -5,7 +5,7 @@ author: Наталия Клименко
 author-id: natalia-klimenko
 categories:
 - archive
-image: /images/170822-leopold.png
+image: /images/teasers/170822-leopold.png
 description: Leopold, T., & Kalmijn, M. (2016). Is Divorce More Painful When Couples Have Children? Evidence From Long-Term Panel Data on Multiple Domains of Well-being....
 aliases:
 - /archive/2017/08/22/leopold/

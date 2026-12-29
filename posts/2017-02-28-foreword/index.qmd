@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170228-foreword.png
+image: /images/teasers/170228-foreword.png
 description: Дорогие читатели,
 aliases:
 - /bonus/2017/02/28/foreword/

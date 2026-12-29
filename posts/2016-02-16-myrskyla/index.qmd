@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160216-myrskyla.png
+image: /images/teasers/160216-myrskyla.png
 description: 'Myrskylä, M., & Margolis, R. (2014). Happiness: Before and After the Kids. Demography, 51(5), 1843–1866. http://doi.org/10.1007/s13524-014-0321-x'
 aliases:
 - /archive/2016/02/16/myrskyla/

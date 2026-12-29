@@ -58,17 +58,17 @@ aliases:
 
 | | |
 |---|---|
-| ![Мария Вилкова](/images/bio-maria-vilkova.jpg){width=80px height=80px} | Мария Вилкова |
-| ![Олеся Клюшина](/images/bio-olesya-kliushina.jpg){width=80px height=80px} | Олеся Клюшина |
-| ![Анна Левина](/images/bio-anna-levina.jpg){width=80px height=80px} | Анна Левина |
-| ![Юлия Лонщикова](/images/bio-julia-lonshchikova.jpg){width=80px height=80px} | Юлия Лонщикова |
-| ![Наталья Клименко](/images/bio-natalia-klimemko.jpg){width=80px height=80px} | Наталья Клименко |
-| ![Анна Бежанишвили](/images/bio-anna-bezhanishvili.jpg){width=80px height=80px} | Анна Бежанишвили |
-| ![Данил Аракелян](/images/bio-danil-arakelyan.jpg){width=80px height=80px} | Данил Аракелян |
-| ![Никита Ганджа](/images/bio-nikita-gandzha.jpg){width=80px height=80px} | Никита Ганджа |
-| ![Софья Ахманаева](/images/bio-sophia-akhmanayva.jpg){width=80px height=80px} | Софья Ахманаева |
-| ![Ирина Замищак](/images/bio-irina-zamishchak.jpg){width=80px height=80px} | Ирина Замищак |
-| ![Галина Манькова](/images/bio-galina-mankova.jpg){width=80px height=80px} | Галина Манькова |
-| ![Вадим Хрюков](/images/bio-vadim-khryukov.jpg){width=80px height=80px} | Вадим Хрюков |
+| ![Мария Вилкова](/images/authors/bio-maria-vilkova.jpg){width=80px height=80px} | Мария Вилкова |
+| ![Олеся Клюшина](/images/authors/bio-olesya-kliushina.jpg){width=80px height=80px} | Олеся Клюшина |
+| ![Анна Левина](/images/authors/bio-anna-levina.jpg){width=80px height=80px} | Анна Левина |
+| ![Юлия Лонщикова](/images/authors/bio-julia-lonshchikova.jpg){width=80px height=80px} | Юлия Лонщикова |
+| ![Наталья Клименко](/images/authors/bio-natalia-klimemko.jpg){width=80px height=80px} | Наталья Клименко |
+| ![Анна Бежанишвили](/images/authors/bio-anna-bezhanishvili.jpg){width=80px height=80px} | Анна Бежанишвили |
+| ![Данил Аракелян](/images/authors/bio-danil-arakelyan.jpg){width=80px height=80px} | Данил Аракелян |
+| ![Никита Ганджа](/images/authors/bio-nikita-gandzha.jpg){width=80px height=80px} | Никита Ганджа |
+| ![Софья Ахманаева](/images/authors/bio-sophia-akhmanayva.jpg){width=80px height=80px} | Софья Ахманаева |
+| ![Ирина Замищак](/images/authors/bio-irina-zamishchak.jpg){width=80px height=80px} | Ирина Замищак |
+| ![Галина Манькова](/images/authors/bio-galina-mankova.jpg){width=80px height=80px} | Галина Манькова |
+| ![Вадим Хрюков](/images/authors/bio-vadim-khryukov.jpg){width=80px height=80px} | Вадим Хрюков |
 
 :::

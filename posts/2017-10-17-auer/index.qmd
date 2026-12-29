@@ -5,7 +5,7 @@ author: Данил Аракелян
 author-id: danil-arakelyan
 categories:
 - archive
-image: /images/171017-auer.jpg
+image: /images/teasers/171017-auer.jpg
 description: Auer, D., Bonoli, G., & Fossati, F. (2017). Why do immigrants have longer periods of unemployment? Swiss evidence. International Migration, 55(1), 157-174. h...
 aliases:
 - /archive/2017/10/17/auer/

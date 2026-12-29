@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/161108-parr.png
+image: /images/teasers/161108-parr.png
 description: 'Parr, N., Li, J., & Tickle, L. (2016). A cost of living longer: Projections of the effects of prospective mortality improvement on economic support ratios fo...'
 aliases:
 - /archive/2016/11/08/parr/

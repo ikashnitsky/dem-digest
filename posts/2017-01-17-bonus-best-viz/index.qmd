@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170117-bonus.png
+image: /images/teasers/170117-bonus.png
 description: С развитием методов визуализации данных все чаще появляются примеры великолепной визуализации демографических данных. Предлагаю вам подборку удачных, на мой...
 aliases:
 - /bonus/2017/01/17/bonus-best-viz/

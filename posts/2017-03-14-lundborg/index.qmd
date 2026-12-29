@@ -5,7 +5,7 @@ author: Юлия Лонщикова
 author-id: julia-lonshchikova
 categories:
 - archive
-image: /images/170314-lundborg.jpg
+image: /images/teasers/170314-lundborg.jpg
 description: 'Lundborg, P., Lyttkens, C. H., & Nystedt, P. (2016). The Effect of Schooling on Mortality: New Evidence From 50,000 Swedish Twins. Demography, 53(4), 1135-11...'
 aliases:
 - /archive/2017/03/14/lundborg/

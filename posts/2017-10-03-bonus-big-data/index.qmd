@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/171003-bonus.jpg
+image: /images/teasers/171003-bonus.jpg
 description: Любопытный спор возник недавно между Facebook и Census Bureau (Бюро переписи населения США). Технологический гигант убеждает рекламодателей, что их реклама м...
 aliases:
 - /bonus/2017/10/03/bonus-big-data/

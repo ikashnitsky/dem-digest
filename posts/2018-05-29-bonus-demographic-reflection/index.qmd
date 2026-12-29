@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/180529-bonus.png
+image: /images/teasers/180529-bonus.png
 description: 'Abel, G. J., Muttarak, R., Bordone, V., & Zagheni, E. (2018). Bowling Together: Scientific Collaboration Networks of Demographers at European Population Conf...'
 aliases:
 - /bonus/2018/05/29/bonus-demographic-reflection/

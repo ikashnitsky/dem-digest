@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160816-kelley.png
+image: /images/teasers/160816-kelley.png
 description: Kelley, J., & Haller, A. O. (2015). Who Benefits from Economic Growth? Work and Pay in Brazil, 1973-1988. Population Review, 54(1), 1-26. http://doi.org/10.1...
 aliases:
 - /archive/2016/08/16/kelley/

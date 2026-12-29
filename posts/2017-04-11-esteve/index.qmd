@@ -5,7 +5,7 @@ author: Мария Вилкова
 author-id: maria-vilkova
 categories:
 - archive
-image: /images/170411-esteve.png
+image: /images/teasers/170411-esteve.png
 description: 'Esteve, A., Schwartz, C. R., van Bavel, J., Permanyer, I., Klesment, M., & García-Román, J. (2016). The End of Hypergamy: Global Trends and Implications. Pop...'
 aliases:
 - /archive/2017/04/11/esteve/

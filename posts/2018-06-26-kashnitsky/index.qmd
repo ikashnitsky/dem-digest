@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/180626-kashnitsky.png
+image: /images/teasers/180626-kashnitsky.png
 description: Kashnitsky, I., & Schöley, J. (2018). Regional population structures at a glance. The Lancet, 392(10143), 209–210. https://doi.org/10.1016/S0140-6736(18)31194-2
 aliases:
 - /archive/2018/06/26/kashnitsky/

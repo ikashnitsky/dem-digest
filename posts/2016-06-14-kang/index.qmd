@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160614-kang.png
+image: /images/teasers/160614-kang.png
 description: 'Kang, S. (2015). Inequality and crime revisited: effects of local inequality and economic segregation on crime. Journal of Population Economics, 29(2), 593-6...'
 aliases:
 - /archive/2016/06/14/kang/

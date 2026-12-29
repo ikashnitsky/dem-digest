@@ -5,7 +5,7 @@ author: Ирина Замищак
 author-id: irina-zamishchak
 categories:
 - archive
-image: /images/180123-akay.jpg
+image: /images/teasers/180123-akay.jpg
 description: Akay, A., Constant, A., Giulietti, C., & Guzi, M. (2017). Ethnic diversity and well-being. Journal of Population Economics, 30(1), 265-306. https://doi.org/1...
 aliases:
 - /archive/2018/01/23/akay/

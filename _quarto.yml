@@ -4,14 +4,7 @@ project:
   resources:
     - images/
     - misc/
-    - favicon.ico
-    - favicon-16x16.png
-    - favicon-32x32.png
-    - apple-touch-icon.png
-    - android-chrome-192x192.png
-    - android-chrome-512x512.png
-    - safari-pinned-tab.svg
-    - mstile-150x150.png
+    - assets/icons/
   render:
     - "index.qmd"
     - "about-ru.qmd"
@@ -24,7 +17,7 @@ website:
   title: "Demographic Digest"
   site-url: https://ikashnitsky.phd/dem-digest
   description: "Демографический Дайджест – регулярная рубрика журнала Демоскоп Weekly, в которой приводятся краткие обзоры демографических статей, публикуемых в ведущих зарубежных журналах."
-  favicon: favicon-32x32.png
+  favicon: assets/icons/favicon-32x32.png
   open-graph: true
   twitter-card:
     creator: "@ikashnitsky"
@@ -66,7 +59,7 @@ format:
     theme:
       - default
       - brand
-      - styles.scss
+      - assets/styles.scss
     toc: false
     anchor-sections: false
     fig-cap-location: bottom

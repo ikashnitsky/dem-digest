@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/161108-ncd-risc.png
+image: /images/teasers/161108-ncd-risc.png
 description: (NCD-RisC), N. R. F. C. (2016). A century of trends in adult human height. eLife, 5, e13410. https://doi.org/10.7554/eLife.13410
 aliases:
 - /archive/2016/11/08/ncd-risc/

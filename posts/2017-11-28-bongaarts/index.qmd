@@ -5,7 +5,7 @@ author: Софья Ахманаева
 author-id: sophia-akhmanayva
 categories:
 - archive
-image: /images/171128-bongaarts.jpg
+image: /images/teasers/171128-bongaarts.jpg
 description: 'Bongaarts, J., Mensch, B. S., & Blanc, A. K. (2017). Trends in the age at reproductive transitions in the developing world: The role of education. Population...'
 aliases:
 - /archive/2017/11/28/bongaarts/

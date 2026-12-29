@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170328-reher.png
+image: /images/teasers/170328-reher.png
 description: Reher, D. S., Sandstrom, G., Sanz-Gimeno, A., & Poppel, F. W. A. van. (2017). Agency in Fertility Decisions in Western Europe During the Demographic Transiti...
 aliases:
 - /archive/2017/03/28/reher/

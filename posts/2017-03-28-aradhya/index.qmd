@@ -5,7 +5,7 @@ author: Олеся Клюшина
 author-id: olesya-kliushina
 categories:
 - archive
-image: /images/170328-aradhya.png
+image: /images/teasers/170328-aradhya.png
 description: 'Aradhya, S., Hedefalk, F., Helgertz, J., & Scott, K. (2016). Region of Origin: Settlement Decisions of Turkish and Iranian Immigrants in Sweden, 1968-2001. P...'
 aliases:
 - /archive/2017/03/28/aradhya/

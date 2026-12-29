@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/171226-bonus.jpg
+image: /images/teasers/171226-bonus.jpg
 description: Каждый год компания Altmetric, которая занимается сбором данных об упоминании научных статей в медийном пространстве и подсчетом собственного индекса «видимо...
 aliases:
 - /bonus/2017/12/26/bonus-altmetric/

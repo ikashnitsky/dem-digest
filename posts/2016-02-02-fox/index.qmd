@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160202-fox.png
+image: /images/teasers/160202-fox.png
 description: 'Fox, J., & Myrskylä, M. (2015). Urban fertility responses to local government programs: Evidence from the 1923-1932 U.S. Demographic Research, 32, 487-532. h...'
 aliases:
 - /archive/2016/02/02/fox/

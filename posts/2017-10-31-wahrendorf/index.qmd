@@ -5,7 +5,7 @@ author: Анна Бежанишвили
 author-id: anna-bezhanishvili
 categories:
 - archive
-image: /images/171031-wahrendorf.jpg
+image: /images/teasers/171031-wahrendorf.jpg
 description: Wahrendorf, M., Akinwale, B., Landy, R., Matthews, K., & Blane, D. (2017). Who in Europe Works beyond the State Pension Age and under which Conditions? Resul...
 aliases:
 - /archive/2017/10/31/wahrendorf/

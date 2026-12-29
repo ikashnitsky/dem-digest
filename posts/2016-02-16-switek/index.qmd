@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160216-switek.png
+image: /images/teasers/160216-switek.png
 description: 'Switek, M. (2016). Internal Migration and Life Satisfaction: Well-Being Paths of Young Adult Migrants. Social Indicators Research, 125(1), 191-241. http://do...'
 aliases:
 - /archive/2016/02/16/switek/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160412-matsudaira.png
+image: /images/teasers/160412-matsudaira.png
 description: 'Matsudaira, J. D. (2015). Economic conditions and the living arrangements of young adults: 1960 to 2011. Journal of Population Economics, 29(1), 167-195. htt...'
 aliases:
 - /archive/2016/04/12/matsudaira/

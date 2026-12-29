@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160119-sanderson.png
+image: /images/teasers/160119-sanderson.png
 description: Sanderson, W. C., & Scherbov, S. (2015). Faster Increases in Human Life Expectancy Could Lead to Slower Population Aging. PLoS ONE, 10(4), e0121922. http://d...
 aliases:
 - /archive/2016/01/19/sanderson/

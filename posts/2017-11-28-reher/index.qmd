@@ -5,7 +5,7 @@ author: Анна Бежанишвили
 author-id: anna-bezhanishvili
 categories:
 - archive
-image: /images/171128-reher.jpg
+image: /images/teasers/171128-reher.jpg
 description: 'Reher, D., & Requena, M. (2017). Elderly women living alone in Spain: the importance of having children. European Journal of Ageing, 1-12. https://doi.org/10...'
 aliases:
 - /archive/2017/11/28/reher/

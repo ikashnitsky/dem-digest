@@ -5,7 +5,7 @@ author: Наталия Клименко
 author-id: natalia-klimenko
 categories:
 - archive
-image: /images/170905-beaujouan.jpg
+image: /images/teasers/170905-beaujouan.jpg
 description: Beaujouan, E. (2016). Second Unions Now More Stable than First? A Comparison of Separation Risks by Union Order in France. European Journal of Population, 32...
 aliases:
 - /archive/2017/09/05/beaujouan/

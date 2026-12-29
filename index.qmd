@@ -20,7 +20,7 @@ listing:
 ---
 
 ::: {.dd-home-banner}
-![](/images/banner-1024x256.png){fig-alt="Demographic Digest"}
+![](/images/site/banner-1024x256.png){fig-alt="Demographic Digest"}
 :::
 
 # Обзоры демографических статей {.home-page-title}

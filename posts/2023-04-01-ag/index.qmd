@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ik0x
 categories:
 - archive
-image: /images/230401-ag.jpg
+image: /images/teasers/230401-ag.jpg
 description: ''
 aliases:
 - /archive/2023/04/01/ag/

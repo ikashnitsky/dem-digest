@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160913-marjavaara.png
+image: /images/teasers/160913-marjavaara.png
 description: Marjavaara, R., & Lundholm, E. (2016). Does Second-Home Ownership Trigger Migration in Later Life? Population, Space and Place, 22(3), 228-240. http://doi.or...
 aliases:
 - /archive/2016/09/13/marjavaara/

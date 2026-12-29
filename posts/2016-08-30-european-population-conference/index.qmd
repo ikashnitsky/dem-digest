@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160830-epc.png
+image: /images/teasers/160830-epc.png
 description: В последний день лета в Майнце (Германия) начинается главная европейская конференция демографов – European Population Conference. Данный выпуск Демографическ...
 aliases:
 - /archive/2016/08/30/european-population-conference/

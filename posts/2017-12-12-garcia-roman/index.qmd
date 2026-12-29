@@ -5,7 +5,7 @@ author: Никита Ганджа
 author-id: nikita-gandzha
 categories:
 - archive
-image: /images/171212-garcia-roman.jpg
+image: /images/teasers/171212-garcia-roman.jpg
 description: 'Garcia-Roman, J., Flood, S., & Genadek, K. (2017). Parents'' time with a partner in a cross-national context: A comparison of the United States, Spain, and Fr...'
 aliases:
 - /archive/2017/12/12/garcia-roman/

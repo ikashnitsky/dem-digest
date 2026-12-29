@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160315-bonus.gif
+image: /images/teasers/160315-bonus.gif
 description: На днях Американская Статистическая Ассоциация (American Statistical Association) впервые за свою 177-летнюю историю опубликовала подробную инструкцию о том,...
 aliases:
 - /bonus/2016/03/15/bonus-p-values/

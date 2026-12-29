@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170530-intro.png
+image: /images/teasers/170530-intro.png
 description: 'Этот выпуск Дайджеста не совсем обычный: в нем авторы сами рассказывают о своих статьях. За последний год наша исследовательская группа опубликовала нескольк...'
 aliases:
 - /archive/2017/05/30/intro/

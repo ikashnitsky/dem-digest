@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/180123-bonus.png
+image: /images/teasers/180123-bonus.png
 description: Хочу сообщить вам, дорогие читатели, о появлении нового крупного игрока в академическом мире – платформы Dimensions.ai. Этот продукт – результат сотрудничест...
 aliases:
 - /bonus/2018/01/23/bonus-dimensions/

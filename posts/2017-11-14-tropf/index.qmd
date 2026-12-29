@@ -5,7 +5,7 @@ author: Юлия Лонщикова
 author-id: julia-lonshchikova-2
 categories:
 - archive
-image: /images/171114-tropf.jpg
+image: /images/teasers/171114-tropf.jpg
 description: Tropf, F. C., & Mandemakers, J. J. (2017). Is the Association Between Education and Fertility Postponement Causal? The Role of Family Background Factors. Dem...
 aliases:
 - /archive/2017/11/14/tropf/

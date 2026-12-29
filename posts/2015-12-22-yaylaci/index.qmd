@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/151222-yaylaci.png
+image: /images/teasers/151222-yaylaci.png
 description: Yaylacı, F. G., & Karakuş, M. (2015). Perceptions and newspaper coverage of Syrian refugees in Turkey. Migration Letters, 12(3), 238–250.
 aliases:
 - /archive/2015/12/22/yaylaci/

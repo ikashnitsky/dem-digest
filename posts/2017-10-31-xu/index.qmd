@@ -5,7 +5,7 @@ author: Ирина Замищак
 author-id: irina-zamishchak
 categories:
 - archive
-image: /images/171031-xu.jpg
+image: /images/teasers/171031-xu.jpg
 description: Xu, X., Li, Y., Liu, X., & Gan, W. (2017). Does religion matter to corruption? Evidence from China. China Economic Review, 42(Supplement C), 34-49. https://d...
 aliases:
 - /archive/2017/10/31/xu/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160301-barclay.png
+image: /images/teasers/160301-barclay.png
 description: 'Barclay, K., & Kolk, M. (2015). Birth Order and Mortality: A Population-Based Cohort Study. Demography, 52(2), 613-639. http://doi.org/10.1007/s13524-015-0377-2'
 aliases:
 - /archive/2016/03/01/barclay/

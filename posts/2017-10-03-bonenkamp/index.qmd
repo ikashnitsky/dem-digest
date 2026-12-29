@@ -5,7 +5,7 @@ author: Анна Бежанишвили
 author-id: anna-bezhanishvili
 categories:
 - archive
-image: /images/171003-bonenkamp.png
+image: /images/teasers/171003-bonenkamp.png
 description: Bonenkamp, J., Meijdam, L., Ponds, E., & Westerhout, E. (2017). Ageing-driven pension reforms. Journal of Population Economics, 30(3), 953-976. https://doi.o...
 aliases:
 - /archive/2017/10/03/bonenkamp/

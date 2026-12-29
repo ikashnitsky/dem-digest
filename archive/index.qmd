@@ -9,7 +9,7 @@ listing:
   sort: "date desc"
   page-size: 500
   date-format: "MMMM D, YYYY"
-  template: ../listings/post-list.ejs
+  template: ../assets/post-list.ejs
 ---
 
 ::: {#archive-listing}

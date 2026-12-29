@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170822-bonus.jpg
+image: /images/teasers/170822-bonus.jpg
 description: Цензура в интернете, устанавливаемая авторитарными режимами, добралась до академического мира. Так, на днях одно из старейших и самых уважаемых в мире издате...
 aliases:
 - /bonus/2017/08/22/bonus-censored/

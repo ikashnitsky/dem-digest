@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/151208-bonus.png
+image: /images/teasers/151208-bonus.png
 description: 'Villamor, E., Dekker, L., Svensson, T., & Cnattingius, S. (2010). Accuracy of the Chinese lunar calendar method to predict a baby’s sex: a population-based s...'
 aliases:
 - /bonus/2015/12/08/bonus-chinese-lunar-calendar/

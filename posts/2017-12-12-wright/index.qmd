@@ -5,7 +5,7 @@ author: Софья Ахманаева
 author-id: sophia-akhmanayva
 categories:
 - archive
-image: /images/171212-wright.jpg
+image: /images/teasers/171212-wright.jpg
 description: 'Wright, D. M., Rosato, M., & O''Reilly, D. (2017). Influence of Heterogamy by Religion on Risk of Marital Dissolution: A Cohort Study of 20,000 Couples. Europ...'
 aliases:
 - /archive/2017/12/12/wright/

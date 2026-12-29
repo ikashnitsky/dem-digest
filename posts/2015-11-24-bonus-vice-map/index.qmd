@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/151124-bonus.png
+image: /images/teasers/151124-bonus.png
 description: 'Stimers, M., Bergstrom, R., Vought, T., & Dulin, M. (2011). Capital Vice in the Midwest: The Spatial Distribution of the Seven Deadly Sins. Journal of Maps,...'
 aliases:
 - /bonus/2015/11/24/bonus-vice-map/

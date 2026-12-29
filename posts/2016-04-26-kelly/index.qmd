@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160426-kelly.png
+image: /images/teasers/160426-kelly.png
 description: Kelly, L. A., & Preston, S. H. (2016). The contribution of a history of heavy smoking to Scotland's mortality disadvantage. Population Studies, 70(1), 59-71....
 aliases:
 - /archive/2016/04/26/kelly/

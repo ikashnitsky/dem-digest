@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170613-schoeley.png
+image: /images/teasers/170613-schoeley.png
 description: Schöley, J., & Willekens, F. (2017). Visualizing compositional data on the Lexis surface. Demographic Research, 36(21), 627–658. https://doi.org/10.4054/DemR...
 aliases:
 - /archive/2017/06/13/schoeley/

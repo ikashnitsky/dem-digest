@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170411-bonus.png
+image: /images/teasers/170411-bonus.png
 description: С тех пор как я начал знакомиться с миром академических публикаций, меня не перестает удивлять его колоссальный размер. При самом искреннем и живом интересе...
 aliases:
 - /bonus/2017/04/11/bonus-citypopulation-de/

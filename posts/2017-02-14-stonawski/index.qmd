@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170214-stonawski.png
+image: /images/teasers/170214-stonawski.png
 description: Stonawski, M., Potančoková, M., & Skirbekk, V. (2016). Fertility Patterns of Native and Migrant Muslims in Europe. Population, Space and Place, 22(6), 552-56...
 aliases:
 - /archive/2017/02/14/stonawski/

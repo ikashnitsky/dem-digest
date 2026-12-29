@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/151222-doocy.png
+image: /images/teasers/151222-doocy.png
 description: 'Doocy, S., Lyles, E., Delbiso, T. D., Robinson, C. W., & The IOCC/GOPA Study Team. (2015). Internal displacement and the Syrian crisis: an analysis of trends...'
 aliases:
 - /archive/2015/12/22/doocy/

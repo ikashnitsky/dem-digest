@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160329-bonus.png
+image: /images/teasers/160329-bonus.png
 description: В качестве бонуса на сей раз две очень странные академические статьи (по крайней мере, одна из них имеет отношение к науке). При написании статей мы часто за...
 aliases:
 - /bonus/2016/03/29/bonus-one-phrasers/

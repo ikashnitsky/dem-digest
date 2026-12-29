@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170131-casterline.png
+image: /images/teasers/170131-casterline.png
 description: 'Casterline, J., & Han, S. (2017). Unrealized fertility: Fertility desires at the end of the reproductive career. Demographic Research, 36(14), 427-454. https...'
 aliases:
 - /archive/2017/01/31/casterline/

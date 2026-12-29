@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160531-sasson.png
+image: /images/teasers/160531-sasson.png
 description: 'Sasson, I. (2016). Trends in Life Expectancy and Lifespan Variation by Educational Attainment: United States, 1990-2010. Demography, 53(2), 269-293. http://d...'
 aliases:
 - /archive/2016/05/31/sasson/

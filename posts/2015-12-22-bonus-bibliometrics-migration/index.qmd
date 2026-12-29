@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/151222-bonus.png
+image: /images/teasers/151222-bonus.png
 description: Sirkeci, I., & Cohen, J. (2015). Measuring impact and the most influential works in Migration Studies. Migration Letters, 12(3), 336-345.
 aliases:
 - /bonus/2015/12/22/bonus-bibliometrics-migration/

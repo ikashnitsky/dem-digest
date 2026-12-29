@@ -5,7 +5,7 @@ author: Галина Манькова
 author-id: galina-mankova
 categories:
 - archive
-image: /images/180515-dewaard.jpg
+image: /images/teasers/180515-dewaard.jpg
 description: 'DeWaard, J., Ha, J. T., Raymer, J., & Wisniowski, A. (2017). Migration from New-Accession Countries and Duration Expectancy in the EU-15: 2002-2008. European...'
 aliases:
 - /archive/2018/05/15/dewaard/

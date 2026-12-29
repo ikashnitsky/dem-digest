@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/151124-bongarts.png
+image: /images/teasers/151124-bongarts.png
 description: Bongaarts, J., & Guilmoto, C. Z. (2015). How many more missing women? Excess female mortality and prenatal sex selection, 1970-2050. Population and Developme...
 aliases:
 - /archive/2015/11/24/bongaarts/

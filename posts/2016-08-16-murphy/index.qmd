@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160816-murphy.png
+image: /images/teasers/160816-murphy.png
 description: Murphy, M. (2016). The Impact of Migration on Long-Term European Population Trends, 1850 to Present. Population and Development Review, 42(2), 225-244. http:...
 aliases:
 - /archive/2016/08/16/murphy/

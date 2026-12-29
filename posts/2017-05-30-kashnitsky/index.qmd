@@ -5,7 +5,7 @@ author: Даниил Кашницикй
 author-id: daniel-kashnitsky
 categories:
 - archive
-image: /images/170530-kashnitsky.png
+image: /images/teasers/170530-kashnitsky.png
 description: Demintseva, E., & Kashnitsky, D. (2016). Contextualizing Migrants' Strategies of Seeking Medical Care in Russia. International Migration, 54(5), 29-42. https...
 aliases:
 - /archive/2017/05/30/kashnitsky/

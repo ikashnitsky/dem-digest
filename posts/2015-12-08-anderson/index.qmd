@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/151208-anderson.png
+image: /images/teasers/151208-anderson.png
 description: Anderson, T., & Kohler, H.-P. (2015). Low Fertility, Socioeconomic Development, and Gender Equity. Population and Development Review, 41(3), 381–407. http://...
 aliases:
 - /archive/2015/12/08/anderson/

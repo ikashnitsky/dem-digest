@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/161222-ncd-risc.png
+image: /images/teasers/161222-ncd-risc.png
 description: '(NCD-RisC), N. R. F. C. (2016). Trends in adult body-mass index in 200 countries from 1975 to 2014: a pooled analysis of 1698 population-based measurement st...'
 aliases:
 - /archive/2016/12/22/ncd-risc/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160614-bonus.jpg
+image: /images/teasers/160614-bonus.jpg
 description: van Poppel, F., & Day, L. H. (1996). A Test of Durkheim's Theory of Suicide--Without Committing the "Ecological Fallacy." American Sociological Review, 61(3)...
 aliases:
 - /bonus/2016/06/14/bonus-durkheim/

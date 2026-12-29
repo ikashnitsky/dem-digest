@@ -5,7 +5,7 @@ author: Олеся Клюшина
 author-id: olesya-kliushina
 categories:
 - archive
-image: /images/170425-van-mol.png
+image: /images/teasers/170425-van-mol.png
 description: Van Mol, C. (2017). Do employers value international study and internships? A comparative analysis of 31 countries. Geoforum, 78, 52-60. https://doi.org/10.1...
 aliases:
 - /archive/2017/04/25/van-mol/

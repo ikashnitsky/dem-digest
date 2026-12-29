@@ -5,7 +5,7 @@ author: Олеся Клюшина
 author-id: olesya-kliushina
 categories:
 - archive
-image: /images/170613-migheli.png
+image: /images/teasers/170613-migheli.png
 description: Migheli, M. (2016). Size of Town, Level of Education and Life Satisfaction in Western Europe. Tijdschrift Voor Economische En Sociale Geografie, n/a-n/a. htt...
 aliases:
 - /archive/2017/06/13/migheli/

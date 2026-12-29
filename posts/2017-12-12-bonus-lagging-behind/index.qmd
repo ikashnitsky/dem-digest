@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/171212-bonus.jpg
+image: /images/teasers/171212-bonus.jpg
 description: Замечательный пример журналистского исследования опубликовала недавно газета Financial Times. Сара О’Коннор отправилась в Блэкпул, самый депрессивный город В...
 aliases:
 - /bonus/2017/12/12/bonus-lagging-behind/

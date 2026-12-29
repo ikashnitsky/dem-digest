@@ -5,7 +5,7 @@ author: Анна Левина
 author-id: anna-levina
 categories:
 - archive
-image: /images/170516-graham.png
+image: /images/teasers/170516-graham.png
 description: 'Graham, C., & Pozuelo, J. R. (2017). Happiness, stress, and age: how the U curve varies across people and places. Journal of Population Economics, 30(1), 225...'
 aliases:
 - /archive/2017/05/16/graham/

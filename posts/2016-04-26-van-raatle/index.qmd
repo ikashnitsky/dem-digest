@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160426-van-raatle.png
+image: /images/teasers/160426-van-raatle.png
 description: 'Van Raalte, A. A., Myrskylä, M., & Martikainen, P. (2015). The role of smoking on mortality compression: An analysis of Finnish occupational social classes,...'
 aliases:
 - /archive/2016/04/26/van-raatle/

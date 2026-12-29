@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/151208-esping-andersen.png
+image: /images/teasers/151208-esping-andersen.png
 description: Esping-Andersen, G., & Billari, F. C. (2015). Re-theorizing Family Demographics. Population and Development Review, 41(1), 1–31. http://doi.org/10.1111/j.172...
 aliases:
 - /archive/2015/12/08/esping-andersen/

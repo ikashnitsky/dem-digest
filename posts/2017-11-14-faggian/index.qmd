@@ -5,7 +5,7 @@ author: Никита Ганджа
 author-id: nikita-gandzha
 categories:
 - archive
-image: /images/171114-faggian.jpg
+image: /images/teasers/171114-faggian.jpg
 description: 'Faggian, A., Rajbhandari, I., & Dotzel, K. R. (2017). The interregional migration of human capital and its regional consequences: a review. Regional Studies,...'
 aliases:
 - /archive/2017/11/14/faggian/

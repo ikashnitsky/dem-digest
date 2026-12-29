@@ -5,7 +5,7 @@ author: Никита Ганджа
 author-id: nikita-gandzha
 categories:
 - archive
-image: /images/180123-dudel.jpg
+image: /images/teasers/180123-dudel.jpg
 description: Dudel, C., & Myrskyl?, M. (2017). Working Life Expectancy at Age 50 in the United States and the Impact of the Great Recession. Demography, 1-23. https://doi...
 aliases:
 - /archive/2018/01/23/dudel/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160927-bonus.jpg
+image: /images/teasers/160927-bonus.jpg
 description: Вот уже больше двух лет экономист Макс Росер уделяет значительную часть своего времени для создания открытого проекта по визуализации значимых данных о разви...
 aliases:
 - /bonus/2016/09/27/bonus-ourworldindata/

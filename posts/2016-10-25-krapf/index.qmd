@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/161025-krapf.png
+image: /images/teasers/161025-krapf.png
 description: 'Krapf, S., Kreyenfeld, M., & Wolf, K. (2016). Gendered Authorship and Demographic Research: An Analysis of 50 Years of Demography. Demography, 53(4), 1169-11...'
 aliases:
 - /archive/2016/10/25/krapf/

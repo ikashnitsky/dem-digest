@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/161206-bonus.gif
+image: /images/teasers/161206-bonus.gif
 description: Okike, K., Hug, K. T., Kocher, M. S., & Leopold, S. S. (2016). Single-blind vs Double-blind Peer Review in the Setting of Author Prestige. JAMA, 316(12), 131...
 aliases:
 - /bonus/2016/12/06/bonus-peer-review/

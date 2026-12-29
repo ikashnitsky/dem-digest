@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160531-camara.png
+image: /images/teasers/160531-camara.png
 description: 'Cámara, A. D. (2015). A biosocial approach to living conditions: inter-generational changes of stature dimorphism in 20th-century Spain. Annals of Human Biol...'
 aliases:
 - /archive/2016/05/31/camara/

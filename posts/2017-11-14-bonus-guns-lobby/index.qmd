@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/171114-bonus.jpg
+image: /images/teasers/171114-bonus.jpg
 description: Шокирующие новости о массовых расстрелах мирных жителей приходят с пугающей регулярностью из США. В 2017 году в США не было периода дольше 5 дней без подобно...
 aliases:
 - /bonus/2017/11/14/bonus-guns-lobby/

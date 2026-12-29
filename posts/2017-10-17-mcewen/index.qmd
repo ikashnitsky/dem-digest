@@ -5,7 +5,7 @@ author: Софья Ахманаева
 author-id: sophia-akhmanayva
 categories:
 - archive
-image: /images/171017-mcewen.jpg
+image: /images/teasers/171017-mcewen.jpg
 description: 'McEwen, C. A., & McEwen, B. S. (2017). Social Structure, Adversity, Toxic Stress, and Intergenerational Poverty: An Early Childhood Model. Annual Review of S...'
 aliases:
 - /archive/2017/10/17/mcewen/

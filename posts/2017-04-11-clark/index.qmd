@@ -5,7 +5,7 @@ author: Юлия Лонщикова
 author-id: julia-lonshchikova
 categories:
 - archive
-image: /images/170411-clark.png
+image: /images/teasers/170411-clark.png
 description: 'Clark, G. (2016). Microbes and markets: was the Black Death an economic revolution? Journal of Demographic Economics, 82(2), 139-165. https://doi.org/10.1017...'
 aliases:
 - /archive/2017/04/11/clark/

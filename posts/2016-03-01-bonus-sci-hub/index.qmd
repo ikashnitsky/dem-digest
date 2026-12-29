@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160301-bonus.png
+image: /images/teasers/160301-bonus.png
 description: Сравнительно недавно научный журналист Саймон Оксенхэм обратил внимание мировой общественности на революционный проект казахстанской программистки Александры...
 aliases:
 - /bonus/2016/03/01/bonus-sci-hub/

@@ -5,7 +5,7 @@ author: Мария Гунько
 author-id: maria-gunko
 categories:
 - archive
-image: /images/170530-gunko.png
+image: /images/teasers/170530-gunko.png
 description: 'Kashnitsky, I., & Gunko, M. (2016). Spatial variation of in-migration to Moscow: testing the effect of housing market. Cities, 59, 30-39. https://doi.org/10....'
 aliases:
 - /archive/2017/05/30/gunko/

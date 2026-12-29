@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/161108-bonus.png
+image: /images/teasers/161108-bonus.png
 description: Кого считать автором статьи и сколько авторов может быть у научной статьи? Эти вопросы все чаще всплывают в академическом мире, особенно с прогрессирующим зн...
 aliases:
 - /bonus/2016/11/08/bonus-multiple-authorship/

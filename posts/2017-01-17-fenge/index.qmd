@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170117-fenge.png
+image: /images/teasers/170117-fenge.png
 description: 'Fenge, R., & Scheubel, B. (2017). Pensions and fertility: back to the roots. Journal of Population Economics, 30(1), 93-139. https://doi.org/10.1007/s00148-0...'
 aliases:
 - /archive/2017/01/17/fenge/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/161025-bonus.png
+image: /images/teasers/161025-bonus.png
 description: В предыдущем выпуске Демографического Дайджеста я рассказывал о том, как энтузиасты, часто анонимно, борются за качество академических публикаций, подвергая...
 aliases:
 - /bonus/2016/10/25/bonus-publons/

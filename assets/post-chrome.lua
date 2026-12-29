@@ -5,7 +5,7 @@ local function load_authors()
     return authors_cache
   end
   local project_dir = quarto.project.directory or "."
-  local path = project_dir .. "/_authors.json"
+  local path = project_dir .. "/assets/authors.json"
   local f = io.open(path, "r")
   if not f then
     authors_cache = {}
@@ -83,7 +83,7 @@ function Pandoc(doc)
     local avatar_html = ""
     if info.avatar and info.avatar ~= "" then
       avatar_html = string.format(
-        '<img class="dd-author-avatar" src="../../images/%s" alt="%s">',
+        '<img class="dd-author-avatar" src="../../images/authors/%s" alt="%s">',
         html_escape(info.avatar),
         html_escape(info.name or "")
       )

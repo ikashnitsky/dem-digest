@@ -5,7 +5,7 @@ author: Вадим Хрюков
 author-id: vadim-khryukov
 categories:
 - archive
-image: /images/180222-balistreri.jpg
+image: /images/teasers/180222-balistreri.jpg
 description: Balistreri, K. S., Joyner, K., & Kao, G. (2017). Trading Youth for Citizenship? The Spousal Age Gap in Cross-Border Marriages. Population and Development Rev...
 aliases:
 - /archive/2018/02/22/balistreri/

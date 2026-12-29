@@ -5,7 +5,7 @@ author: Леонид Гаврилов
 author-id: leonid-gavrilov
 categories:
 - archive
-image: /images/170228-tarkhov.png
+image: /images/teasers/170228-tarkhov.png
 description: Tarkhov, A. E., Menshikov, L. I., & Fedichev, P. O. (2017). Strehler-Mildvan correlation is a degenerate manifold of Gompertz fit. Journal of Theoretical Bio...
 aliases:
 - /archive/2017/02/28/tarkhov/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/171017-bonus.jpg
+image: /images/teasers/171017-bonus.jpg
 description: Поведение людей в социальных сетях - колоссальный источник данных, с помощью которых возможно "пощупать" ранее недоступные для статистики явления. Так, совме...
 aliases:
 - /bonus/2017/10/17/bonus-fall-in-love/

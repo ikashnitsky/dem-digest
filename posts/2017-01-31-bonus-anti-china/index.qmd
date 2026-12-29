@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170131-bonus.png
+image: /images/teasers/170131-bonus.png
 description: Искажения соотношения полов в отдельно взятых населениях вызывает тяжелые социальные последствия. Эта тема в последние годы постоянно всплывает в демографиче...
 aliases:
 - /bonus/2017/01/31/bonus-anti-china/

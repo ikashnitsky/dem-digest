@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160216-bonus.png
+image: /images/teasers/160216-bonus.png
 description: Чему только не лепят сегодня популярный ярлык Big Data. Нечастый пример анализа и визуализации действительно необъятного массива информации представил недавн...
 aliases:
 - /bonus/2016/02/16/bonus-happiness/

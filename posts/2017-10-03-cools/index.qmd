@@ -5,7 +5,7 @@ author: Юлия Лонщикова
 author-id: julia-lonshchikova-2
 categories:
 - archive
-image: /images/171003-cools.jpg
+image: /images/teasers/171003-cools.jpg
 description: 'Cools, S., Markussen, S., & Strøm, M. (2017). Children and Careers: How Family Size Affects Parents’ Labor Market Outcomes in the Long Run. Demography. https...'
 aliases:
 - /archive/2017/10/03/cools/

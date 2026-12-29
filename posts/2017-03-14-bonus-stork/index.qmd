@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170314-bonus.jpg
+image: /images/teasers/170314-bonus.jpg
 description: Многие развитые и даже развивающиеся страны в условиях стремительно ускоряющегося старения населения пытаются стимулировать семьи иметь больше детей. Даже Ки...
 aliases:
 - /bonus/2017/03/14/bonus-stork/

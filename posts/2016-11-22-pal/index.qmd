@@ -5,7 +5,7 @@ author: Светлана Бирюкова
 author-id: sveta-biryukova
 categories:
 - archive
-image: /images/161122-pal.png
+image: /images/teasers/161122-pal.png
 description: 'Pal, I., & Waldfogel, J. (2016). The Family Gap in Pay: New Evidence for 1967 to 2013. RSF: The Russell Sage Foundation Journal of the Social Sciences, 2(4),...'
 aliases:
 - /archive/2016/11/22/pal/

@@ -5,7 +5,7 @@ author: Галина Манькова
 author-id: galina-mankova
 categories:
 - archive
-image: /images/180529-grow.jpg
+image: /images/teasers/180529-grow.jpg
 description: 'Grow, A., Schnor, C., & Van Bavel, J. (2017). The reversal of the gender gap in education and relative divorce risks: A matter of alternatives in partner cho...'
 aliases:
 - /archive/2018/05/29/grow/

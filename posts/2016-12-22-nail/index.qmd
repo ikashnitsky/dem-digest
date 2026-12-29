@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/161222-nail.png
+image: /images/teasers/161222-nail.png
 description: 'Nail, T. (2016). A Tale of Two Crises: Migration and Terrorism after the Paris Attacks. Studies in Ethnicity and Nationalism, 16(1), 158-167. https://doi.org...'
 aliases:
 - /archive/2016/12/22/nail/

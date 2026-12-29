@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170516-bonus.jpg
+image: /images/teasers/170516-bonus.jpg
 description: Как выглядел квартал с плотностью населения более 2 миллионов человек на квадратный километр? Что если трущобы строить одну над другой в 14 этажей? Как самоо...
 aliases:
 - /bonus/2017/05/16/bonus-kowloon/

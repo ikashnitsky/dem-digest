@@ -5,7 +5,7 @@ author: Анна Бурмистрова
 author-id: anna-burmistrova
 categories:
 - archive
-image: /images/180403-damman.jpg
+image: /images/teasers/180403-damman.jpg
 description: Damman, M., & van Duijn, R. (2017). Intergenerational Support in the Transition From Work to Retirement. Work, Aging and Retirement, 3(1), 66-76. https://doi...
 aliases:
 - /archive/2018/04/03/damman/

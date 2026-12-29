@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/160119-bonus.jpg
+image: /images/teasers/160119-bonus.jpg
 description: Вдохновившись умением Сандерсона и Щербова емко и эффектно называть статьи, я решил поискать исследования на эту тему. Как ни странно, они есть. Итак, какое...
 aliases:
 - /bonus/2016/01/19/bonus-paper-titles/

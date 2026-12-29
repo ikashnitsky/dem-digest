@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160119-dukhovnov.png
+image: /images/teasers/160119-dukhovnov.png
 description: Dukhovnov, D., & Zagheni, E. (2015). Who Takes Care of Whom in the United States? Time Transfers by Age and Sex. Population and Development Review, 41(2), 18...
 aliases:
 - /archive/2016/01/19/dukhovnov/

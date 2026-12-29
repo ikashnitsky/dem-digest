@@ -5,7 +5,7 @@ author: Мария Вилкова
 author-id: maria-vilkova
 categories:
 - archive
-image: /images/170228-kashyap.png
+image: /images/teasers/170228-kashyap.png
 description: Kashyap, R., & Villavicencio, F. (2016). The Dynamics of Son Preference, Technology Diffusion, and Fertility Decline Underlying Distorted Sex Ratios at Birth...
 aliases:
 - /archive/2017/02/28/kashyap/

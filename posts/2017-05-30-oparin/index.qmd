@@ -5,7 +5,7 @@ author: Дмитрий Опарин
 author-id: dima-oparin
 categories:
 - archive
-image: /images/170530-oparin.jpg
+image: /images/teasers/170530-oparin.jpg
 description: Oparin, D. A. (2017). Migration and contemporary Muslim space in Moscow. Contextualizing North Caucasian loud Dhikr and the religious practices of Central As...
 aliases:
 - /archive/2017/05/30/oparin/

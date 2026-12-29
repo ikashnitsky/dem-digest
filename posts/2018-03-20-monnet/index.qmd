@@ -5,7 +5,7 @@ author: Галина Манькова
 author-id: galina-mankova
 categories:
 - archive
-image: /images/180320-monnet.jpg
+image: /images/teasers/180320-monnet.jpg
 description: Monnet, E., & Wolf, C. (2017). Demographic cycles, migration and housing investment. Journal of Housing Economics, 38, 38-49. https://doi.org/10.1016/j.jhe.2...
 aliases:
 - /archive/2018/03/20/monnet/

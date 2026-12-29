@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/180403-bonus.png
+image: /images/teasers/180403-bonus.png
 description: Как обычно, The New York Times радует красивой и информативной визуализацией. Отраженный в виде наглядной анимации, результат свежего исследования фиксирует...
 aliases:
 - /bonus/2018/04/03/bonus-equal-opprtunities/

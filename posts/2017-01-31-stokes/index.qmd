@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170131-stokes.png
+image: /images/teasers/170131-stokes.png
 description: Stokes, A., & Preston, S. H. (2016). How Dangerous Is Obesity? Issues in Measurement and Interpretation. Population and Development Review, 42(4), 595-614. h...
 aliases:
 - /archive/2017/01/31/stokes/

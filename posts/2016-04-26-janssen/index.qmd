@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160426-janssen.png
+image: /images/teasers/160426-janssen.png
 description: 'Janssen, F., Rousson, V., & Paccaud, F. (2015). The role of smoking in changes in the survival curve: an empirical study in 10 European countries. Annals of...'
 aliases:
 - /archive/2016/04/26/janssen/

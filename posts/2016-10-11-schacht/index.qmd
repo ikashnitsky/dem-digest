@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/161011-schacht.png
+image: /images/teasers/161011-schacht.png
 description: 'Schacht, R., Tharp, D., & Smith, K. (2016). Marriage markets and male mating effort: violence and crime are elevated where men are rare. Human Nature, 1-12....'
 aliases:
 - /archive/2016/10/11/schacht/

@@ -60,17 +60,17 @@ Since 2016 *Demographic Digest* welcomes contributions from external authors. In
 
 | | |
 |---|---|
-| ![Maria Vilkova](/images/bio-maria-vilkova.jpg){width=80px height=80px} | Maria Vilkova |
-| ![Olesya Kliushina](/images/bio-olesya-kliushina.jpg){width=80px height=80px} | Olesya Kliushina |
-| ![Anna Levina](/images/bio-anna-levina.jpg){width=80px height=80px} | Anna Levina |
-| ![Julia Lonshchikova](/images/bio-julia-lonshchikova.jpg){width=80px height=80px} | Julia Lonshchikova |
-| ![Natalia Klimenko](/images/bio-natalia-klimemko.jpg){width=80px height=80px} | Natalia Klimenko |
-| ![Anna Bezhanishvili](/images/bio-anna-bezhanishvili.jpg){width=80px height=80px} | Anna Bezhanishvili |
-| ![Danil Arakelyan](/images/bio-danil-arakelyan.jpg){width=80px height=80px} | Danil Arakelyan |
-| ![Nikita Gandzha](/images/bio-nikita-gandzha.jpg){width=80px height=80px} | Nikita Gandzha |
-| ![Sophia Akhmanayva](/images/bio-sophia-akhmanayva.jpg){width=80px height=80px} | Sophia Akhmanayva |
-| ![Irina Zamishchak](/images/bio-irina-zamishchak.jpg){width=80px height=80px} | Irina Zamishchak |
-| ![Galina Mankova](/images/bio-galina-mankova.jpg){width=80px height=80px} | Galina Mankova |
-| ![Vadim Khryukov](/images/bio-vadim-khryukov.jpg){width=80px height=80px} | Vadim Khryukov |
+| ![Maria Vilkova](/images/authors/bio-maria-vilkova.jpg){width=80px height=80px} | Maria Vilkova |
+| ![Olesya Kliushina](/images/authors/bio-olesya-kliushina.jpg){width=80px height=80px} | Olesya Kliushina |
+| ![Anna Levina](/images/authors/bio-anna-levina.jpg){width=80px height=80px} | Anna Levina |
+| ![Julia Lonshchikova](/images/authors/bio-julia-lonshchikova.jpg){width=80px height=80px} | Julia Lonshchikova |
+| ![Natalia Klimenko](/images/authors/bio-natalia-klimemko.jpg){width=80px height=80px} | Natalia Klimenko |
+| ![Anna Bezhanishvili](/images/authors/bio-anna-bezhanishvili.jpg){width=80px height=80px} | Anna Bezhanishvili |
+| ![Danil Arakelyan](/images/authors/bio-danil-arakelyan.jpg){width=80px height=80px} | Danil Arakelyan |
+| ![Nikita Gandzha](/images/authors/bio-nikita-gandzha.jpg){width=80px height=80px} | Nikita Gandzha |
+| ![Sophia Akhmanayva](/images/authors/bio-sophia-akhmanayva.jpg){width=80px height=80px} | Sophia Akhmanayva |
+| ![Irina Zamishchak](/images/authors/bio-irina-zamishchak.jpg){width=80px height=80px} | Irina Zamishchak |
+| ![Galina Mankova](/images/authors/bio-galina-mankova.jpg){width=80px height=80px} | Galina Mankova |
+| ![Vadim Khryukov](/images/authors/bio-vadim-khryukov.jpg){width=80px height=80px} | Vadim Khryukov |
 
 :::

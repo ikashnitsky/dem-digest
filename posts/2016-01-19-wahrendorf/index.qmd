@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/160119-wahrendorf.png
+image: /images/teasers/160119-wahrendorf.png
 description: 'Wahrendorf, M. (2015). Previous employment histories and quality of life in older ages: sequence analyses using SHARELIFE. Ageing & Society, 35(09), 1928-195...'
 aliases:
 - /archive/2016/01/19/wahrendorf/

@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/170905-napierala.jpg
+image: /images/teasers/170905-napierala.jpg
 description: Napierala, J., & Wojtyńska, A. (2017). Trapped in migrants’ sectors? Polish women in the Icelandic labour market. International Migration, 55(1), 128–141. ht...
 aliases:
 - /archive/2017/09/05/napierala/

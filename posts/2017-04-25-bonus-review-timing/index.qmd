@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - bonus
-image: /images/170425-bonus.png
+image: /images/teasers/170425-bonus.png
 description: Процесс рецензирования академических публикаций очень небыстрый. Иногда статья проходит насколько кругов рецензирования, и весь процесс растягивается на годы...
 aliases:
 - /bonus/2017/04/25/bonus-review-timing/

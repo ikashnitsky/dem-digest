@@ -5,7 +5,7 @@ author: Наталия Клименко
 author-id: natalia-klimenko
 categories:
 - archive
-image: /images/170627-peri-rotem.jpg
+image: /images/teasers/170627-peri-rotem.jpg
 description: 'Peri-Rotem, N. (2016). Religion and Fertility in Western Europe: Trends Across Cohorts in Britain, France and the Netherlands. European Journal of Population...'
 aliases:
 - /archive/2017/06/27/peri-rotem/

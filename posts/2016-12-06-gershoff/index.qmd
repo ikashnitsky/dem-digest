@@ -5,7 +5,7 @@ author: Илья Кашницкий
 author-id: ilya
 categories:
 - archive
-image: /images/161206-gershoff.jpg
+image: /images/teasers/161206-gershoff.jpg
 description: 'Gershoff, E. T., & Grogan-Kaylor, A. (2016). Spanking and child outcomes: Old controversies and new meta-analyses. Journal of Family Psychology, 30(4), 453-4...'
 aliases:
 - /archive/2016/12/06/gershoff/

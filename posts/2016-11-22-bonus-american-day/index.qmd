@@ -5,7 +5,7 @@ author: Светлана Бирюкова
 author-id: sveta-biryukova
 categories:
 - bonus
-image: /images/161122-bonus.png
+image: /images/teasers/161122-bonus.png
 description: Не так давно один из постоянных авторов американского образовательно-познавательного проекта Flowing Data статистик Натан Яу опубликовал очередной анализ дан...
 aliases:
 - /bonus/2016/11/22/bonus-american-day/

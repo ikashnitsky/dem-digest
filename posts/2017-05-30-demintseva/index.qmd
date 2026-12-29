@@ -5,7 +5,7 @@ author: Екатерина Деминцева
 author-id: ekaterina-demintseva
 categories:
 - archive
-image: /images/170530-demintseva.png
+image: /images/teasers/170530-demintseva.png
 description: 'Demintseva, E. (2017). Labour migrants in post-Soviet Moscow: patterns of settlement. Journal of Ethnic and Migration Studies, 0(0), 1-17. https://doi.org/10...'
 aliases:
 - /archive/2017/05/30/demintseva/
