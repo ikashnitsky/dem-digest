@@ -1,0 +1,77 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - images/
+    - misc/
+    - favicon.ico
+    - favicon-16x16.png
+    - favicon-32x32.png
+    - apple-touch-icon.png
+    - android-chrome-192x192.png
+    - android-chrome-512x512.png
+    - safari-pinned-tab.svg
+    - mstile-150x150.png
+  render:
+    - "index.qmd"
+    - "about-ru.qmd"
+    - "about-en.qmd"
+    - "archive/index.qmd"
+    - "bonus/index.qmd"
+    - "posts/*/index.qmd"
+
+website:
+  title: "Demographic Digest"
+  site-url: https://ikashnitsky.phd/dem-digest
+  description: "Демографический Дайджест – регулярная рубрика журнала Демоскоп Weekly, в которой приводятся краткие обзоры демографических статей, публикуемых в ведущих зарубежных журналах."
+  favicon: favicon-32x32.png
+  open-graph: true
+  twitter-card:
+    creator: "@ikashnitsky"
+    site: "@ikashnitsky"
+  navbar:
+    background: "#ffffff"
+    foreground: "#000000"
+    pinned: false
+    collapse-below: lg
+    right:
+      - text: "Архив"
+        href: archive/index.qmd
+      - text: "Бонус"
+        href: bonus/index.qmd
+      - text: "О проекте"
+        href: about-ru.qmd
+      - text: "About"
+        href: about-en.qmd
+      - text: "ikashnitsky.phd"
+        href: https://ikashnitsky.phd
+        target: _blank
+  page-footer:
+    background: "#ffffff"
+    border: false
+    left: |
+      ::: {.dd-footer-nav}
+      [Домой](/index.qmd)
+      [Демоскоп Weekly](http://demoscope.ru){target="_blank"}
+      [Демографическое Обозрение](https://demreview.hse.ru){target="_blank"}
+      [Илья Кашницкий](https://ikashnitsky.phd){target="_blank"}
+      :::
+
+      ::: {.dd-copyright}
+      © Demographic Digest ([ilya.kashnitsky@gmail.com](mailto:ilya.kashnitsky@gmail.com)). Powered by [Quarto](https://quarto.org){target="_blank"}.
+      :::
+
+format:
+  html:
+    theme:
+      - default
+      - brand
+      - styles.scss
+    toc: false
+    anchor-sections: false
+    fig-cap-location: bottom
+    grid:
+      body-width: 820px
+      sidebar-width: 0px
+      margin-width: 268px
+      gutter-width: 1.618rem

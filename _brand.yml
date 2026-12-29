@@ -1,0 +1,49 @@
+meta:
+  name: Demographic Digest
+  link: https://ikashnitsky.phd/dem-digest/
+
+logo:
+  small: images/logo-120x120.png
+
+color:
+  palette:
+    white: "#ffffff"
+    black: "#000000"
+    dark-teal: "#002626"
+    teal: "#269292"
+    dark-link: "#114141"
+    bright-teal: "#00a6a6"
+    light-cyan: "#ccffff"
+    border-gray: "#dddddd"
+    muted-gray: "#999999"
+    blue: "#3498db"
+    green: "#2ecc71"
+    yellow: "#f1c40f"
+    red: "#e74c3c"
+  foreground: dark-teal
+  background: white
+  primary: teal
+  secondary: muted-gray
+  info: blue
+  success: green
+  warning: yellow
+  danger: red
+
+typography:
+  fonts:
+    - family: Alegreya
+      source: google
+      weight: [400, 500, 600, 700]
+      style: [normal, italic]
+  base:
+    family: Alegreya
+    size: 16px
+    line-height: 1.5
+  headings:
+    family: Alegreya
+    weight: 700
+    color: dark-teal
+  monospace:
+    family: monospace
+  link:
+    color: teal

@@ -1,0 +1,16 @@
+---
+title: "Архив обзоров"
+page-layout: full
+listing:
+  id: archive-listing
+  contents: ../posts/*/index.qmd
+  include:
+    categories: "{archive}"
+  sort: "date desc"
+  page-size: 500
+  date-format: "MMMM D, YYYY"
+  template: ../listings/post-list.ejs
+---
+
+::: {#archive-listing}
+:::
