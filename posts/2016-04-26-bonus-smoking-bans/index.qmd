@@ -1,0 +1,21 @@
+---
+title: Борьба с курением в мире
+date: '2016-04-26'
+author: Илья Кашницкий
+author-id: ilya
+categories:
+- bonus
+image: /images/160426-bonus.png
+description: Приведенная ниже карта отражает законодательно принятые меры против курения в странах мира.
+aliases:
+- /bonus/2016/04/26/bonus-smoking-bans/
+---
+
+Приведенная ниже [карта](https://en.wikipedia.org/wiki/List_of_smoking_bans) отражает законодательно принятые меры против курения в странах мира.
+
+[![fig1][f1]][f1]  
+
+[f1]: /images/2016/683-fig-bonus.png
+
+***
+**[Публикация в жунрале Демоскоп Weekly, #683-684](http://demoscope.ru/weekly/2016/0683/digest05.php)**

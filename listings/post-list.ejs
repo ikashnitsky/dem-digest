@@ -1,0 +1,11 @@
+```{=html}
+<ul class="dd-post-list list">
+<% for (const item of items) { %>
+  <li <%= metadataAttrs(item) %>>
+    <span class="dd-post-list-date"><%= item.date %></span>
+    <span class="dd-post-list-sep">&raquo;</span>
+    <a href="<%- item.path %>"><%= item.title %></a>
+  </li>
+<% } %>
+</ul>
+```

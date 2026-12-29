@@ -1,0 +1,29 @@
+---
+title: ""
+pagetitle: "Demographic Digest"
+page-layout: full
+title-block-banner: false
+listing:
+  id: posts-listing
+  contents: posts
+  sort: "date desc"
+  type: grid
+  grid-columns: 4
+  page-size: 200
+  image-height: ""
+  fields: [image, date, title, description]
+  date-format: "MMMM D, YYYY"
+  feed:
+    title: "Demographic Digest"
+    type: partial
+    items: 20
+---
+
+::: {.dd-home-banner}
+![](/images/banner-1024x256.png){fig-alt="Demographic Digest"}
+:::
+
+# Обзоры демографических статей {.home-page-title}
+
+::: {#posts-listing}
+:::

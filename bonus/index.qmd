@@ -1,0 +1,16 @@
+---
+title: "Архив бонусных заметок"
+page-layout: full
+listing:
+  id: bonus-listing
+  contents: ../posts/*/index.qmd
+  include:
+    categories: "{bonus}"
+  sort: "date desc"
+  page-size: 500
+  date-format: "MMMM D, YYYY"
+  template: ../listings/post-list.ejs
+---
+
+::: {#bonus-listing}
+:::

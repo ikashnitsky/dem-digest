@@ -1,0 +1,5 @@
+format:
+  html:
+    body-classes: dd-post
+    filters:
+      - ../_filters/post-chrome.lua
